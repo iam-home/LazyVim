@@ -85,7 +85,7 @@ return {
     end,
   },
 
-  { -- kanagawa-dragon
+  { -- kanagawa
     "rebelot/kanagawa.nvim",
     -- event = "VeryLazy",
     name = "kanagawa",
@@ -118,7 +118,7 @@ return {
         },
       })
 
-      -- vim.cmd("colorscheme kanagawa-dragon")
+      -- vim.cmd("colorscheme kanagawa")
     end,
   },
 
